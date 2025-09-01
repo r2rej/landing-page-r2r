@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 // Função para manter o backend ativo
 function keepBackendAlive() {
-    const backendUrl = 'https://r2r-backend.onrender.com/health';
+    const backendUrl = 'https://landing-page-r2r.onrender.com/health';
     
     // Função para fazer health check
     async function healthCheck() {
@@ -149,7 +149,7 @@ if (form) {
                 message: formData.get('message')
             };
             
-                                                            const response = await fetch('https://r2r-backend.onrender.com/send-email', {
+                                                            const response = await fetch('https://landing-page-r2r.onrender.com/send-email', {
                             method: 'POST',
                             headers: {
                                 'Content-Type': 'application/json',
